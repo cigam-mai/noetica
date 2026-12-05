@@ -1,12 +1,10 @@
 # David Alan Hoag's 1999 Playing-Card Artwork
 
-This directory is the archival home for David Alan Hoag's original digital playing-card deck, created in 1999 and preserved for use in **The Vanishing Thought**.
+This directory is the archival home for David Alan Hoag's original digital playing-card deck, created in 1999 and intended for use in **The Vanishing Thought**.
 
-## Archive
+## Archive package
 
-- `playing-card-deck-1999.zip` — the original GIF artwork, preserved together in a single ZIP archive.
-
-The archive contains 105 GIF files:
+The prepared archive is named `playing-card-deck-1999.zip`. It contains 105 original GIF files:
 
 | Asset | Count | Purpose |
 |---|---:|---|
@@ -16,12 +14,14 @@ The archive contains 105 GIF files:
 
 The narrow pip images are distinct, intentional assets. They are not redundant copies of the full-card images.
 
+**Import status:** this README and the archive layout are prepared on the `add-1999-playing-card-deck` branch. The ZIP binary itself still needs to be added to this directory before the branch is merged.
+
 ## Provenance and preservation
 
 - Creator: David Alan Hoag
 - Creation: 1999 (the source archive carries August 1999 file timestamps)
 - Source format: GIF
-- Preservation: retain the original image files and filenames; do not recompress or redraw the source artwork when making archival copies.
+- Preservation: retain the original image files and filenames; do not redraw the source artwork when making archival copies.
 
 The clean archive omits only AppleDouble/macOS metadata entries (the `__MACOSX/` folder and `._*` sidecar files). All 105 actual GIF assets are retained unchanged.
 
