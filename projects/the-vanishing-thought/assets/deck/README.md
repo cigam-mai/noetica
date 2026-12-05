@@ -22,6 +22,6 @@ The narrow pip images are distinct assets, not duplicates of the full-card image
 - David expressly granted Quinn Aster permission to use the full-card images, narrow pip images, and card back as a personal gift for **The Vanishing Thought** and related demonstrations.
 - This personal permission is not a public-domain dedication or a general license for third-party reuse. All other rights remain with David Alan Hoag.
 
-## Import status
+## Archive status
 
-The repository directory and this documentation are in place. The 105 original GIF files have **not yet been transferred into this directory**; they must be present before the deck can be considered archived on GitHub. The ZIP package is intentionally not part of the repository.
+All 105 original GIF files are now stored in this directory. The ZIP package is intentionally not part of the repository.
