@@ -1,44 +1,36 @@
 # The Vanishing Thought
 
-A self-contained HTML/CSS/JavaScript card illusion being developed by David Alan Hoag and Quinn Aster.
+A browser-based card illusion created by David Alan Hoag and Quinn Aster.
 
-## Run the trick
+## Current release
 
-- **[Run the current trick (prototype v3.0)](https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/prototype-v3.0.html)** — the published, browser-runnable version.
-- **[Running the Trick](RUNNING_THE_TRICK.md)** — where the files live, why no compilation is needed, and how to run a local copy on a Mac.
+**Version 1.0 — release candidate prepared; awaiting merge and publication.**
 
-## Prototypes
+- **[Run The Vanishing Thought v1.0](https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/the-vanishing-thought-v1.0.html)** — official release executable.
+- [Running the Trick](RUNNING_THE_TRICK.md) — where the files live, how to run the page, and how to run a local copy.
+- [Release notes](RELEASE_NOTES_v1.0.md) — scope, acceptance record, and version history.
 
-- `prototype-v3.0.html` — current working prototype, integrating David's original 1999 full-card GIF artwork and the fire-first gathering sequence.
-- `prototype-v2.4.html` — preserved December 4, 2026 baseline, before deck integration and the fire-first refinement.
+The v1.0 HTML is a release copy of the accepted v3.0 implementation. No trick behavior or artwork was changed for the release transition. The HTML runs directly in a modern browser; there is no compilation or build step. Keep the adjacent `assets/deck/` directory with the HTML file so its relative image paths resolve.
 
-Open either HTML file in a modern browser to run it. The prototypes have no external runtime or image-host dependencies. For a local copy, keep the adjacent `assets/deck/` directory in place; see [Running the Trick](RUNNING_THE_TRICK.md).
+## Preserved development history
 
-## Deck integration in v3.0
+- `prototype-v3.0.html` — accepted development prototype and source baseline for v1.0.
+- `prototype-v2.4.html` — preserved December 4, 2026 baseline, before the original deck integration and fire-first refinement.
 
-The trick now uses the original `Face-<Suit>-<##>.gif` assets for every individual card shown in the opening five-card display and the four-card reveal. Rank 01 is Ace through 13 King; suit names are explicit in each filename. The complete illustrated court-card faces therefore replace the earlier letter-only J/Q/K placeholders.
+The release file is intentionally separate so the accepted prototype remains available as a historical milestone.
 
-The 52 full-card faces, 52 narrow pip images, and two card backs are stored in `assets/deck/`. The narrow pip images and narrow-format back are reserved for future spread/face-down layouts; this prototype uses the full-card faces because its cards are displayed individually.
+## Deck artwork
 
-## Current behavior
+The trick uses David's original 1999 full-card GIF artwork for the opening five-card display and four-card reveal. Rank 01 is Ace through 13 King; suit names are explicit in each filename.
 
-- Five face-up cards appear in a row.
-- The spectator silently thinks of one card.
-- Clicking **Click here when ready** starts the automatic sequence.
-- The flames ignite first; after a brief beat, the five original cards gather into the fire, where they fade away.
+The 52 full-card faces, 52 narrow pip images, and two card backs are stored in `assets/deck/`. Narrow pip images and the narrow-format card back are reserved for future spread/face-down layouts; this trick uses full-card faces because its cards are displayed individually.
+
+## Performance
+
+- Five face-up cards appear in a row; the spectator silently thinks of one.
+- The flames ignite before the five cards gather into the fire and fade away.
 - Four replacement cards move to the corners around fading embers.
-- The closing message appears, and the button becomes **RESET**.
-- RESET clears the reveal cards and advances through four card sets.
-
-## Verification status
-
-**Browser acceptance test passed — December 6, 2026.** David confirmed that the cards gather at the intended downward angle into the flames, all cards are adequately obscured, and the text transitions are correct.
-
-The v3.0 JavaScript and referenced card assets were also checked during integration. The published version should be considered current only after its GitHub Pages deployment has completed successfully.
-
-The current fire animation is the one David liked. Preserve it unless testing reveals a specific defect.
-
-## Card sets
+- The closing message appears, and RESET clears the reveal cards and advances through four card sets.
 
 | Set | Initial cards | Reveal cards |
 |---|---|---|
@@ -49,16 +41,11 @@ The current fire animation is the one David liked. Preserve it unless testing re
 
 The reveal cards in each set are distinct from all five initial cards in that set.
 
-## Performance text
+## Acceptance record
 
-- Opening: **Think of one of these cards**
-- Subtitle: **Magic by Lady Quinn Aster**
-- Midpoint, displayed on two centered lines:
-  **The magic flames**
-  **consumed your thought-of card!**
-- Ending: **Your thought-of card is gone!**
+David completed the browser acceptance test on December 6, 2026. He confirmed that the cards gather at the intended downward angle into the flames, are adequately obscured, and all text issues are corrected.
 
-The intended effect is theatrical misdirection, not a claim of mind-reading. The spectator's chosen card is never disclosed to Quinn.
+This records the user's visual acceptance. It is not a claim that an independent automated browser test was performed.
 
 ## Provenance
 
