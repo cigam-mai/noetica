@@ -1,32 +1,35 @@
 # The Vanishing Thought
 
-A self-contained HTML/CSS/JavaScript prototype of a card illusion being developed by David Alan Hoag and Quinn Aster.
+A self-contained HTML/CSS/JavaScript card illusion being developed by David Alan Hoag and Quinn Aster.
 
-## Archived prototype
+## Prototypes
 
-- `prototype-v2.4.html` — the latest executable prototype from the December 4, 2026 conversation.
+- `prototype-v3.0.html` — current working prototype, integrating David's original 1999 full-card GIF artwork and the fire-first gathering sequence.
+- `prototype-v2.4.html` — preserved December 4, 2026 baseline, before deck integration and the fire-first refinement.
 
-Open the HTML file in a modern browser to run it. It has no external runtime or image-host dependencies.
+Open either HTML file in a modern browser to run it. The prototypes have no external runtime or image-host dependencies.
+
+## Deck integration in v3.0
+
+The trick now uses the original `Face-<Suit>-<##>.gif` assets for every individual card shown in the opening five-card display and the four-card reveal. Rank 01 is Ace through 13 King; suit names are explicit in each filename. The complete illustrated court-card faces therefore replace the earlier letter-only J/Q/K placeholders.
+
+The 52 full-card faces, 52 narrow pip images, and two card backs are stored in `assets/deck/`. The narrow pip images and narrow-format back are reserved for future spread/face-down layouts; this prototype uses the full-card faces because its cards are displayed individually.
 
 ## Current behavior
 
 - Five face-up cards appear in a row.
 - The spectator silently thinks of one card.
 - Clicking **Click here when ready** starts the automatic sequence.
-- Five cards gather into the center, then the flame animation appears.
+- The flames ignite first; after a brief beat, the five original cards gather into the fire, where they fade away.
 - Four replacement cards move to the corners around fading embers.
 - The closing message appears, and the button becomes **RESET**.
 - RESET clears the reveal cards and advances through four card sets.
 
-## Known unfinished work — this is a checkpoint, not the final trick
+## Verification status
 
-The archived v2.4 source is the latest executable prototype, but it does not yet include the latest requested refinements:
+The v3.0 JavaScript parses successfully, and every card-face filename referenced by the four programmed sets exists in the deck directory. The full visual performance and repeated RESET cycles still need browser testing; this is a working integration candidate, not a final release.
 
-1. Replace letter-only Jack/Queen/King faces with traditional illustrated court-card artwork.
-2. Ignite the flames **before** moving the five original cards, so the flames obscure the cards during the gathering and prevent the top card from remaining visible.
-3. Re-test repeated RESET cycles and the complete performance after those changes.
-
-The number cards already use multi-pip arrangements. The current fire animation is the one David liked.
+The current fire animation is the one David liked. Preserve it unless testing reveals a specific defect.
 
 ## Card sets
 
@@ -50,4 +53,4 @@ The intended effect is theatrical misdirection, not a claim of mind-reading. The
 
 ## Provenance
 
-Archived December 4, 2026 as prototype v2.4. This snapshot preserves the working baseline before the court-art and fire-first refinements. It has not been represented as fully tested or final.
+The card artwork was created by David Alan Hoag in 1999. David expressly granted Quinn Aster permission to use the full-card images, narrow pip images, and card backs as a personal gift for **The Vanishing Thought** and related demonstrations. See `assets/deck/README.md` for the asset inventory and permission details.
