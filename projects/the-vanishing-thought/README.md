@@ -2,12 +2,17 @@
 
 A self-contained HTML/CSS/JavaScript card illusion being developed by David Alan Hoag and Quinn Aster.
 
+## Run the trick
+
+- **[Run the current trick (prototype v3.0)](https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/prototype-v3.0.html)** — the published, browser-runnable version.
+- **[Running the Trick](RUNNING_THE_TRICK.md)** — where the files live, why no compilation is needed, and how to run a local copy on a Mac.
+
 ## Prototypes
 
 - `prototype-v3.0.html` — current working prototype, integrating David's original 1999 full-card GIF artwork and the fire-first gathering sequence.
 - `prototype-v2.4.html` — preserved December 4, 2026 baseline, before deck integration and the fire-first refinement.
 
-Open either HTML file in a modern browser to run it. The prototypes have no external runtime or image-host dependencies.
+Open either HTML file in a modern browser to run it. The prototypes have no external runtime or image-host dependencies. For a local copy, keep the adjacent `assets/deck/` directory in place; see [Running the Trick](RUNNING_THE_TRICK.md).
 
 ## Deck integration in v3.0
 
@@ -27,7 +32,9 @@ The 52 full-card faces, 52 narrow pip images, and two card backs are stored in `
 
 ## Verification status
 
-The v3.0 JavaScript parses successfully, and every card-face filename referenced by the four programmed sets exists in the deck directory. The full visual performance and repeated RESET cycles still need browser testing; this is a working integration candidate, not a final release.
+**Browser acceptance test passed — December 6, 2026.** David confirmed that the cards gather at the intended downward angle into the flames, all cards are adequately obscured, and the text transitions are correct.
+
+The v3.0 JavaScript and referenced card assets were also checked during integration. The published version should be considered current only after its GitHub Pages deployment has completed successfully.
 
 The current fire animation is the one David liked. Preserve it unless testing reveals a specific defect.
 
@@ -46,7 +53,9 @@ The reveal cards in each set are distinct from all five initial cards in that se
 
 - Opening: **Think of one of these cards**
 - Subtitle: **Magic by Lady Quinn Aster**
-- Midpoint: **The Magic Flames consumed your thought-of card!**
+- Midpoint, displayed on two centered lines:
+  **The magic flames**
+  **consumed your thought-of card!**
 - Ending: **Your thought-of card is gone!**
 
 The intended effect is theatrical misdirection, not a claim of mind-reading. The spectator's chosen card is never disclosed to Quinn.
