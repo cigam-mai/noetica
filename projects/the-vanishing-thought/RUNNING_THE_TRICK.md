@@ -1,18 +1,18 @@
 # Running The Vanishing Thought
 
-This guide explains how to run the current card trick, where its executable files live, and how to run a copy on your own computer.
+This guide explains how to run the released card trick, where its executable files live, and how to run a copy on your own computer.
 
 ## Quick start: run the published version
 
 Open the current GitHub Pages version in a modern web browser:
 
-**[Run The Vanishing Thought — prototype v3.0](https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/prototype-v3.0.html)**
+**[Run The Vanishing Thought — release v1.0](https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/the-vanishing-thought-v1.0.html)**
 
 That link is the live, browser-runnable version of the trick. It does not require an installer, compiler, or build step.
 
 If you have just merged a change and the page still looks unchanged, GitHub Pages may still be publishing it or your browser may have cached the earlier file. Wait for the Pages deployment to complete, then hard-refresh the page. In Chrome on a Mac, use **Command-Shift-R**. You can also try a temporary cache-busting query, for example:
 
-`https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/prototype-v3.0.html?v=14`
+`https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/the-vanishing-thought-v1.0.html?v=14`
 
 Change the query value when you need to bypass a cached copy; it is not part of the filename.
 
@@ -26,7 +26,7 @@ The important files and folders are:
 
 | Repository path | Purpose |
 |---|---|
-| `projects/the-vanishing-thought/prototype-v3.0.html` | The current runnable trick: HTML, CSS, and JavaScript are all in this file. |
+| `projects/the-vanishing-thought/the-vanishing-thought-v1.0.html` | The current runnable trick: HTML, CSS, and JavaScript are all in this file. |
 | `projects/the-vanishing-thought/assets/deck/` | The card-face GIF images loaded by the trick. |
 | `projects/the-vanishing-thought/README.md` | Project overview, prototype history, behavior, and card-set notes. |
 | `projects/the-vanishing-thought/RUNNING_THE_TRICK.md` | This guide. |
@@ -57,7 +57,7 @@ There is no separate source-to-executable compilation process and no external Ja
 
 5. In your browser, open:
 
-   `http://localhost:8000/projects/the-vanishing-thought/prototype-v3.0.html`
+   `http://localhost:8000/projects/the-vanishing-thought/the-vanishing-thought-v1.0.html`
 
 6. To stop the local server, return to Terminal and press **Control-C**.
 
@@ -82,7 +82,7 @@ For this project:
 
 - Owner: `cigam-mai`
 - Repository: `noetica`
-- HTML path: `projects/the-vanishing-thought/prototype-v3.0.html`
+- HTML path: `projects/the-vanishing-thought/the-vanishing-thought-v1.0.html`
 
 Put those pieces together and you get the published link at the top of this guide.
 
@@ -90,13 +90,13 @@ GitHub Pages publishes the repository's website files; it does not compile the H
 
 ## Making changes safely
 
-- Edit `prototype-v3.0.html` for changes to the trick's layout, styling, timing, or behavior.
+- For future development, branch from the release and work in a new prototype file; do not silently alter the v1.0 release artifact.
 - Keep the deck artwork under `assets/deck/` and preserve the established filenames.
 - Test the local version in a browser before proposing a change.
 - Use a pull request so the change can be reviewed before it is merged and published.
 - After merge, confirm that the GitHub Pages deployment succeeded before treating the published page as updated.
 
-The accepted v3.0 performance has passed David's browser acceptance test: the five cards gather into the flames at the intended angle, the chosen card is adequately obscured, and the on-screen text transitions correctly.
+The v1.0 release is a behavior-preserving copy of the accepted v3.0 performance. David's browser acceptance test confirmed: the five cards gather into the flames at the intended angle, the chosen card is adequately obscured, and the on-screen text transitions correctly.
 
 ---
 
