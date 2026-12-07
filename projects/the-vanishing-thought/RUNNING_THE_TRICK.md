@@ -8,7 +8,7 @@ Open **[The Vanishing Thought — v1.1 on GitHub Pages](https://cigam-mai.github
 
 Version 1.1 is the current release on the repository's `main` branch. It is the human-readable edition of the accepted v1.0 trick: the HTML, CSS, and JavaScript have been reformatted for easier reading and maintenance, without intentionally changing the trick's behavior.
 
-The GitHub Pages URL is the expected published address. Its live deployment status has not been independently verified, so if the link does not open, use the local-copy instructions below or check the repository's **Actions** tab for the Pages deployment.
+David has verified that the published v1.1 page opens and performs correctly.
 
 The page does not require an installer, compiler, or build step.
 
@@ -99,7 +99,7 @@ GitHub Pages publishes the repository's website files; it does not compile the H
 - Use a pull request so the change can be reviewed before it is merged and published.
 - After merge, confirm that the GitHub Pages deployment succeeded before treating the public page as updated.
 
-Version 1.1 was merged into `main` in pull request #16. The readability pass preserved the v1.0 HTML/CSS/JavaScript token sequences (ignoring whitespace and comments), and automated browser testing exercised the complete interaction sequence at desktop and mobile viewport sizes. That automated test used placeholder GIF responses. David subsequently confirmed that the trick still performs as it should; live GitHub Pages deployment remains a separate check.
+Version 1.1 was merged into `main` in pull request #16. The readability pass preserved the v1.0 HTML/CSS/JavaScript token sequences (ignoring whitespace and comments), and automated browser testing exercised the complete interaction sequence at desktop and mobile viewport sizes. That automated test used placeholder GIF responses. David has verified the published v1.1 page and confirmed that the trick performs as it should.
 
 ---
 
