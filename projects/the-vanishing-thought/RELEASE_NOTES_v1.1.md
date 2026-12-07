@@ -1,6 +1,6 @@
 # The Vanishing Thought — Version 1.1
 
-**Status:** Merged into `main` in pull request #16. David has confirmed that the trick still performs as it should. GitHub Pages deployment has not been independently verified.
+**Status:** Merged into `main` in pull request #16. David has verified the published GitHub Pages v1.1 page and confirmed that the trick performs as it should.
 
 ## Purpose
 
@@ -26,7 +26,7 @@ No new trick features, visual redesign, card artwork changes, or behavior change
 - [x] Headless Chromium functional test completed at desktop (1440 × 900) and mobile (390 × 844) viewport sizes.
 - [x] David confirmed that the v1.1 trick still performs as it should.
 - [x] Pull request #16 merged into `main`.
-- [ ] Independently confirm GitHub Pages deployment and open the published v1.1 URL.
+- [x] David verified the published GitHub Pages v1.1 URL and confirmed that the trick performs as it should.
 
 ### Browser test details
 
@@ -45,4 +45,4 @@ The JavaScript and CSS token sequences in v1.1 match v1.0 when whitespace and co
 - Pull request [#16](https://github.com/cigam-mai/noetica/pull/16) was merged on December 7, 2026.
 - The accepted development prototype and earlier historical baselines remain preserved.
 
-The v1.1 source and documentation are committed to the repository. The public GitHub Pages deployment should be considered confirmed only after its deployment status is checked and the published page is opened successfully.
+The v1.1 source and documentation are committed to the repository. David has confirmed that the published GitHub Pages v1.1 page opens and performs correctly.
