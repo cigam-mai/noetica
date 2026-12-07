@@ -4,11 +4,15 @@ This guide explains how to run the released card trick, where its executable fil
 
 ## Quick start: run the published version
 
-After this release PR is merged and the GitHub Pages deployment succeeds, open the v1.0 release in a modern web browser:
+Open the current published v1.0 release in a modern web browser:
 
 **[Run The Vanishing Thought — release v1.0](https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/the-vanishing-thought-v1.0.html)**
 
-This is the intended published URL. Until the release is merged and deployed, use the local instructions below or the accepted v3.0 prototype. The page does not require an installer, compiler, or build step.
+Version 1.1 is a readability-only candidate under review. It is not the published version yet. After its pull request is merged and the GitHub Pages deployment succeeds, its URL will be:
+
+`https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/the-vanishing-thought-v1.1.html`
+
+The page does not require an installer, compiler, or build step.
 
 If you have just merged a change and the page still looks unchanged, GitHub Pages may still be publishing it or your browser may have cached the earlier file. Wait for the Pages deployment to complete, then hard-refresh the page. In Chrome on a Mac, use **Command-Shift-R**. You can also try a temporary cache-busting query, for example:
 
@@ -26,10 +30,12 @@ The important files and folders are:
 
 | Repository path | Purpose |
 |---|---|
-| `projects/the-vanishing-thought/the-vanishing-thought-v1.0.html` | The v1.0 release executable: HTML, CSS, and JavaScript are all in this file; it becomes publicly available after merge and deployment. |
-| `projects/the-vanishing-thought/assets/deck/` | The card-face GIF images loaded by the trick. |
+| `projects/the-vanishing-thought/the-vanishing-thought-v1.0.html` | The v1.0 release executable, currently published. |
+| `projects/the-vanishing-thought/the-vanishing-thought-v1.1.html` | Readability-only v1.1 candidate; available after its PR is merged and Pages deploys it. |
+| `projects/the-vanishing-thought/assets/deck/` | The card-face GIF images loaded by either version. |
 | `projects/the-vanishing-thought/README.md` | Project overview, prototype history, behavior, and card-set notes. |
 | `projects/the-vanishing-thought/RUNNING_THE_TRICK.md` | This guide. |
+| `projects/the-vanishing-thought/RELEASE_NOTES_v1.1.md` | Scope and verification status for the readable-source update. |
 
 The HTML refers to card images using relative paths such as `assets/deck/Face-Hearts-05.gif`. Keep the HTML file and its `assets/deck/` folder together in the same directory structure. Downloading only the HTML file will leave it without its card artwork.
 
@@ -55,9 +61,10 @@ There is no separate source-to-executable compilation process and no external Ja
    python3 -m http.server 8000
    ```
 
-5. In your browser, open:
+5. In your browser, open the version you want to test:
 
-   `http://localhost:8000/projects/the-vanishing-thought/the-vanishing-thought-v1.0.html`
+   - v1.0: `http://localhost:8000/projects/the-vanishing-thought/the-vanishing-thought-v1.0.html`
+   - v1.1: `http://localhost:8000/projects/the-vanishing-thought/the-vanishing-thought-v1.1.html`
 
 6. To stop the local server, return to Terminal and press **Control-C**.
 
@@ -82,9 +89,9 @@ For this project:
 
 - Owner: `cigam-mai`
 - Repository: `noetica`
-- HTML path: `projects/the-vanishing-thought/the-vanishing-thought-v1.0.html`
+- HTML path: `projects/the-vanishing-thought/the-vanishing-thought-v1.0.html` or, after v1.1 is merged and deployed, `projects/the-vanishing-thought/the-vanishing-thought-v1.1.html`
 
-Put those pieces together and you get the published link at the top of this guide.
+Put those pieces together and you get the published link above.
 
 GitHub Pages publishes the repository's website files; it does not compile the HTML into a separate executable. After a change is merged into the publishing branch, the Pages workflow deploys the updated files. The deployment status can be checked in the repository's **Actions** tab.
 
