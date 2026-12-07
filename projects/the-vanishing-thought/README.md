@@ -4,13 +4,16 @@ A browser-based card illusion created by David Alan Hoag and Quinn Aster.
 
 ## Current release
 
-**Version 1.0 — release candidate prepared; awaiting merge and publication.**
+**Version 1.0 — published baseline. Version 1.1 is in review.**
 
-- **[Run The Vanishing Thought v1.0](https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/the-vanishing-thought-v1.0.html)** — official release executable.
+- **[Run The Vanishing Thought v1.0](https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/the-vanishing-thought-v1.0.html)** — current published executable.
 - [Running the Trick](RUNNING_THE_TRICK.md) — where the files live, how to run the page, and how to run a local copy.
-- [Release notes](RELEASE_NOTES_v1.0.md) — scope, acceptance record, and version history.
+- [Release notes v1.0](RELEASE_NOTES_v1.0.md) — scope, acceptance record, and version history.
+- [Release notes v1.1](RELEASE_NOTES_v1.1.md) — readability-only source update and verification status.
 
-The v1.0 HTML is a release copy of the accepted v3.0 implementation. No trick behavior or artwork was changed for the release transition. The HTML runs directly in a modern browser; there is no compilation or build step. Keep the adjacent `assets/deck/` directory with the HTML file so its relative image paths resolve.
+The v1.0 HTML remains the published baseline and is not modified by the v1.1 work. The v1.1 candidate is a separately named, human-readable copy of the v1.0 HTML. It is intended to preserve the same HTML structure, CSS rules, JavaScript statements, card sets, timings, selectors, and runtime behavior. It does not replace v1.0 until reviewed, merged, and tested.
+
+Both versions run directly in a modern browser; there is no compilation or build step. Keep the adjacent `assets/deck/` directory with either HTML file so its relative image paths resolve.
 
 ## Preserved development history
 
@@ -43,9 +46,9 @@ The reveal cards in each set are distinct from all five initial cards in that se
 
 ## Acceptance record
 
-David completed the browser acceptance test on December 6, 2026. He confirmed that the cards gather at the intended downward angle into the flames, are adequately obscured, and all text issues are corrected.
+David completed the browser acceptance test on December 6, 2026 for the v1.0 performance. He confirmed that the cards gather at the intended downward angle into the flames, are adequately obscured, and all text issues are corrected.
 
-This records the user's visual acceptance. It is not a claim that an independent automated browser test was performed.
+The v1.1 candidate has passed static JavaScript syntax validation and a token-level comparison confirming that its JavaScript and CSS tokens match v1.0 after whitespace is ignored. Browser-based runtime acceptance of v1.1 remains pending; see [Release notes v1.1](RELEASE_NOTES_v1.1.md).
 
 ## Provenance
 
