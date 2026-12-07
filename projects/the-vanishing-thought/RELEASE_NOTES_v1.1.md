@@ -40,7 +40,7 @@ The JavaScript and CSS token sequences in v1.1 match v1.0 when whitespace and co
 
 ## Version relationship
 
-- **v1.0** remains the current published baseline.
+- **v1.0** remains the main-branch baseline; the GitHub Pages deployment status was not independently verified during this test.
 - **v1.1** is a separately named readable-source copy of v1.0.
 - The accepted development prototype and earlier historical baselines remain preserved.
 
