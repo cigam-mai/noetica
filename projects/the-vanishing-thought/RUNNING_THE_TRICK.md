@@ -4,9 +4,9 @@ This guide explains how to run the released card trick, where its executable fil
 
 ## Quick start: run the published version
 
-Open the current published v1.0 release in a modern web browser:
+If GitHub Pages is enabled and deployed for the main branch, open the v1.0 page in a modern web browser:
 
-**[Run The Vanishing Thought — release v1.0](https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/the-vanishing-thought-v1.0.html)**
+**[Open The Vanishing Thought — v1.0 on GitHub Pages](https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/the-vanishing-thought-v1.0.html)**
 
 Version 1.1 is a readability-only candidate under review. It is not the published version yet. After its pull request is merged and the GitHub Pages deployment succeeds, its URL will be:
 
@@ -30,7 +30,7 @@ The important files and folders are:
 
 | Repository path | Purpose |
 |---|---|
-| `projects/the-vanishing-thought/the-vanishing-thought-v1.0.html` | The v1.0 release executable, currently published. |
+| `projects/the-vanishing-thought/the-vanishing-thought-v1.0.html` | The v1.0 HTML baseline on the main branch. |
 | `projects/the-vanishing-thought/the-vanishing-thought-v1.1.html` | Readability-only v1.1 candidate; available after its PR is merged and Pages deploys it. |
 | `projects/the-vanishing-thought/assets/deck/` | The card-face GIF images loaded by either version. |
 | `projects/the-vanishing-thought/README.md` | Project overview, prototype history, behavior, and card-set notes. |
@@ -81,7 +81,7 @@ Then start the server and open the same localhost URL.
 
 ## How the GitHub Pages link is formed
 
-The published address follows this pattern once GitHub Pages has deployed the relevant commit:
+The public address follows this pattern if GitHub Pages is enabled and has deployed the relevant commit:
 
 `https://<owner>.github.io/<repository>/<path-within-repository>`
 
