@@ -4,14 +4,14 @@ A browser-based card illusion created by David Alan Hoag and Quinn Aster.
 
 ## Current release
 
-**Version 1.0 — published baseline. Version 1.1 is in review.**
+**Version 1.0 — main-branch baseline. Version 1.1 is in review.**
 
-- **[Run The Vanishing Thought v1.0](https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/the-vanishing-thought-v1.0.html)** — current published executable.
+- **[Run The Vanishing Thought v1.0](https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/the-vanishing-thought-v1.0.html)** — v1.0 browser page (GitHub Pages deployment status not independently verified here).
 - [Running the Trick](RUNNING_THE_TRICK.md) — where the files live, how to run the page, and how to run a local copy.
 - [Release notes v1.0](RELEASE_NOTES_v1.0.md) — scope, acceptance record, and version history.
 - [Release notes v1.1](RELEASE_NOTES_v1.1.md) — readability-only source update and verification status.
 
-The v1.0 HTML remains the published baseline and is not modified by the v1.1 work. The v1.1 candidate is a separately named, human-readable copy of the v1.0 HTML. It is intended to preserve the same HTML structure, CSS rules, JavaScript statements, card sets, timings, selectors, and runtime behavior. It does not replace v1.0 until reviewed, merged, and visually accepted.
+The v1.0 HTML remains the main-branch baseline and is not modified by the v1.1 work. The v1.1 candidate is a separately named, human-readable copy of the v1.0 HTML. It is intended to preserve the same HTML structure, CSS rules, JavaScript statements, card sets, timings, selectors, and runtime behavior. It does not replace v1.0 until reviewed, merged, and visually accepted.
 
 Both versions run directly in a modern browser; there is no compilation or build step. Keep the adjacent `assets/deck/` directory with either HTML file so its relative image paths resolve.
 
