@@ -4,14 +4,14 @@ A browser-based card illusion created by David Alan Hoag and Quinn Aster.
 
 ## Current release
 
-**Version 1.0 — main-branch baseline. Version 1.1 is in review.**
+**Version 1.1 — merged into the main branch.**
 
-- **[Run The Vanishing Thought v1.0](https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/the-vanishing-thought-v1.0.html)** — v1.0 browser page (GitHub Pages deployment status not independently verified here).
-- [Running the Trick](RUNNING_THE_TRICK.md) — where the files live, how to run the page, and how to run a local copy.
-- [Release notes v1.0](RELEASE_NOTES_v1.0.md) — scope, acceptance record, and version history.
-- [Release notes v1.1](RELEASE_NOTES_v1.1.md) — readability-only source update and verification status.
+- **[Run The Vanishing Thought v1.1](https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/the-vanishing-thought-v1.1.html)** — expected GitHub Pages address for the current release; live deployment has not been independently verified.
+- [Running the Trick](RUNNING_THE_TRICK.md) — where the files live, how to run the current version, and how to run a local copy.
+- [Release notes v1.0](RELEASE_NOTES_v1.0.md) — original release scope and acceptance record.
+- [Release notes v1.1](RELEASE_NOTES_v1.1.md) — readable-source update and verification record.
 
-The v1.0 HTML remains the main-branch baseline and is not modified by the v1.1 work. The v1.1 candidate is a separately named, human-readable copy of the v1.0 HTML. It is intended to preserve the same HTML structure, CSS rules, JavaScript statements, card sets, timings, selectors, and runtime behavior. It does not replace v1.0 until reviewed, merged, and visually accepted.
+Version 1.1 is the human-readable edition of the accepted v1.0 trick. The HTML, CSS, and JavaScript were reformatted for easier inspection and maintenance. The v1.0 file remains preserved as an untouched baseline. No new trick features or behavior changes were intended.
 
 Both versions run directly in a modern browser; there is no compilation or build step. Keep the adjacent `assets/deck/` directory with either HTML file so its relative image paths resolve.
 
@@ -20,7 +20,7 @@ Both versions run directly in a modern browser; there is no compilation or build
 - `prototype-v3.0.html` — accepted development prototype and source baseline for v1.0.
 - `prototype-v2.4.html` — preserved December 4, 2026 baseline, before the original deck integration and fire-first refinement.
 
-The release file is intentionally separate so the accepted prototype remains available as a historical milestone.
+The release files are intentionally separate so accepted milestones remain available as historical artifacts.
 
 ## Deck artwork
 
@@ -44,11 +44,13 @@ The 52 full-card faces, 52 narrow pip images, and two card backs are stored in `
 
 The reveal cards in each set are distinct from all five initial cards in that set.
 
-## Acceptance record
+## Verification and acceptance
 
-David completed the browser acceptance test on December 6, 2026 for the v1.0 performance. He confirmed that the cards gather at the intended downward angle into the flames, are adequately obscured, and all text issues are corrected.
+David accepted the v1.0 performance after confirming that the cards gather at the intended downward angle into the flames, are adequately obscured, and all text issues are corrected.
 
-The v1.1 candidate has passed JavaScript syntax validation, CSS/JavaScript token-equivalence checks against v1.0, and a headless Chromium functional test at desktop and mobile viewport sizes. The browser test exercised the opening five cards, fire activation, gathering, four-card reveal, closing message, and RESET. It used placeholder GIF responses, so inspection of the original card artwork and visual acceptance remain pending. See [Release notes v1.1](RELEASE_NOTES_v1.1.md).
+For v1.1, JavaScript syntax validation, CSS/JavaScript token-equivalence checks against v1.0, and a headless Chromium functional test at desktop and mobile viewport sizes all passed. The automated browser test exercised the opening five cards, fire activation, gathering, four-card reveal, closing message, and RESET. It used placeholder GIF responses rather than David's original artwork.
+
+After the v1.1 merge, David confirmed that the trick still performs as it should. This is the manual performance acceptance for the current version. The live GitHub Pages deployment is a separate item and has not been independently verified. See [Release notes v1.1](RELEASE_NOTES_v1.1.md) for the detailed test record.
 
 ## Provenance
 
