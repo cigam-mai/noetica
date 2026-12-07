@@ -6,7 +6,7 @@ A browser-based card illusion created by David Alan Hoag and Quinn Aster.
 
 **Version 1.1 — merged into the main branch.**
 
-- **[Run The Vanishing Thought v1.1](https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/the-vanishing-thought-v1.1.html)** — expected GitHub Pages address for the current release; live deployment has not been independently verified.
+- **[Run The Vanishing Thought v1.1](https://cigam-mai.github.io/noetica/projects/the-vanishing-thought/the-vanishing-thought-v1.1.html)** — published v1.1 release, verified by David.
 - [Running the Trick](RUNNING_THE_TRICK.md) — where the files live, how to run the current version, and how to run a local copy.
 - [Release notes v1.0](RELEASE_NOTES_v1.0.md) — original release scope and acceptance record.
 - [Release notes v1.1](RELEASE_NOTES_v1.1.md) — readable-source update and verification record.
@@ -50,7 +50,7 @@ David accepted the v1.0 performance after confirming that the cards gather at th
 
 For v1.1, JavaScript syntax validation, CSS/JavaScript token-equivalence checks against v1.0, and a headless Chromium functional test at desktop and mobile viewport sizes all passed. The automated browser test exercised the opening five cards, fire activation, gathering, four-card reveal, closing message, and RESET. It used placeholder GIF responses rather than David's original artwork.
 
-After the v1.1 merge, David confirmed that the trick still performs as it should. This is the manual performance acceptance for the current version. The live GitHub Pages deployment is a separate item and has not been independently verified. See [Release notes v1.1](RELEASE_NOTES_v1.1.md) for the detailed test record.
+After the v1.1 merge, David confirmed that the trick still performs as it should. This is the manual performance acceptance for the current version. David has also verified the published GitHub Pages v1.1 page. See [Release notes v1.1](RELEASE_NOTES_v1.1.md) for the detailed test record.
 
 ## Provenance
 
